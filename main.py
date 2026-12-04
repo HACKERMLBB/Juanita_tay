@@ -20,7 +20,9 @@ MIXDROP_EMAIL = os.getenv('MIXDROP_EMAIL')
 MIXDROP_FOLDER_ID = os.getenv('MIXDROP_FOLDER_ID')
 PORT = int(os.getenv('PORT', 10000))
 
-LINKS = [ " "
+LINKS = [ "https://chaturbate.com/aisha_funny",
+        "https://chaturbate.com/juanita_tay",
+         
 
 ]
 WATCH_FILE = "watchlist.json"
