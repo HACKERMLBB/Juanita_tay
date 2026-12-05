@@ -20,7 +20,7 @@ MIXDROP_EMAIL = os.getenv('MIXDROP_EMAIL')
 MIXDROP_FOLDER_ID = os.getenv('MIXDROP_FOLDER_ID')
 PORT = int(os.getenv('PORT', 10000))
 
-LINKS = [ "https://chaturbate.com/aisha_funny",
+LINKS = [ "https://chaturbate.com/pucca7",
         "https://chaturbate.com/juanita_tay",
          "https://chaturbate.com/_natasha18_",
          
