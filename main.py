@@ -13,17 +13,15 @@ import yt_dlp
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
-TOKEN = os.getenv('BOT_TOKEN')
-CHANNEL_ID = os.getenv('CHANNEL_ID')
-MIXDROP_API_KEY = os.getenv('MIXDROP_API_KEY')
-MIXDROP_EMAIL = os.getenv('MIXDROP_EMAIL')
-MIXDROP_FOLDER_ID = os.getenv('MIXDROP_FOLDER_ID')
+TOKEN = "9234893293:AAH2D0btjTHGawsfVSkI2_rq1rS1-Q0b71A"
+CHANNEL_ID = "-1003855454152"
+MIXDROP_API_KEY = "7XWBFLVG92gjsKnc"
+MIXDROP_EMAIL = "mllegend249@gmail.com"
+MIXDROP_FOLDER_ID = 
 PORT = int(os.getenv('PORT', 10000))
 
-LINKS = [ "https://chaturbate.com/pucca7",
+LINKS = [
         "https://chaturbate.com/juanita_tay",
-         "https://chaturbate.com/_natasha18_",
-         
 
 ]
 WATCH_FILE = "watchlist.json"
