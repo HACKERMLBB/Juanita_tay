@@ -22,6 +22,7 @@ PORT = int(os.getenv('PORT', 10000))
 
 LINKS = [
         "https://chaturbate.com/juanita_tay",
+        "https://chaturbate.com/pamelacullen",
 
 ]
 WATCH_FILE = "watchlist.json"
